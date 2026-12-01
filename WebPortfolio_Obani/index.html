@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mel Jansen E. Obani – Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7A2 2 0 0 1 22 16.9z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+</defs></svg>
+
+<button class="btn burger" id="burger" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg class="ico"><use href="#i-menu"/></svg></button>
+<div class="overlay" id="overlay"></div>
+
+<aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+  <div class="logo">MJ.</div>
+  <div class="name">Mel Jansen E. Obani</div>
+  <div class="role">BS Information Technology Student</div>
+  <nav class="nav">
+    <a href="#home" class="active"><svg class="ico"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#about"><svg class="ico"><use href="#i-user"/></svg><span>About Me</span></a>
+    <a href="#projects"><svg class="ico"><use href="#i-folder"/></svg><span>Projects</span></a>
+    <a href="#skills"><svg class="ico"><use href="#i-code"/></svg><span>Skills</span></a>
+    <a href="#leadership"><svg class="ico"><use href="#i-briefcase"/></svg><span>Leadership</span></a>
+    <a href="#certifications"><svg class="ico"><use href="#i-award"/></svg><span>Achievements</span></a>
+    <a href="#gallery"><svg class="ico"><use href="#i-image"/></svg><span>Gallery</span></a>
+    <a href="#contacts"><svg class="ico"><use href="#i-mail"/></svg><span>Contacts</span></a>
+  </nav>
+  <div class="foot">
+    <button class="btn" id="theme" aria-label="Toggle light or dark mode"><svg class="ico moon"><use href="#i-moon"/></svg><svg class="ico sun"><use href="#i-sun"/></svg></button>
+    <div class="social">
+      <a class="btn" href="https://web.facebook.com/meljansen.encarnacionobani" aria-label="Facebook" target="_blank" rel="noopener"><svg class="ico"><use href="#i-fb"/></svg></a>
+      <a class="btn" href="mailto:mjnsnobani26@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
+    </div>
+  </div>
+</aside>
+
+<dialog id="viewer" aria-labelledby="v-title"><div class="dhead"><h3 id="v-title"></h3><button class="sbtn" id="v-close" type="button">Close</button></div><div class="dbody" id="v-body"></div></dialog>
+<a class="btn totop" id="totop" href="#home" aria-label="Back to top"><svg class="ico"><use href="#i-up"/></svg></a>
+
+<main>
+  <section id="home">
+    <div class="profile">
+      <img class="photo" src="images/Profile.webp" alt="Portrait of Mel Jansen E. Obani">
+      <div class="pinfo">
+        <h1>Mel Jansen E. Obani</h1>
+        <p class="pos" aria-label="BS Information Technology Student"><span id="role" aria-hidden="true">BS Information Technology Student</span></p>
+        <p class="tagline">Aspiring IT Professional | Student Leader | Technology Enthusiast</p>
+        <p class="lead">A dedicated Information Technology student with a strong interest in technology, digital solutions, and continuous learning. Equipped with skills in document preparation, web development, information management, and collaboration, I strive to develop practical solutions and contribute positively to technology-driven environments.</p>
+        <p class="btns">
+          <a class="cta" href="#projects">Explore My Projects</a>
+          <a class="cta ghost" href="images/Resume.pdf" download>Download My Resume</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am Mel Jansen E. Obani, an undergraduate Bachelor of Science in Information Technology student at St. Anthony's College, San Jose, Antique, with an expected graduation year of 2027.</p>
+    <p>I consider myself adaptable, detail-oriented, and responsible, with experience in student leadership, project management, and academic system development. Through my academic journey, I have developed skills in handling information, preparing documentation, working with different technologies, and collaborating with others.</p>
+    <p>I am continuously seeking opportunities to improve my technical and professional abilities and apply what I have learned in real-world settings.</p>
+
+    <h3 style="margin-top:32px">Personal Information</h3>
+    <div class="info-table">
+      <div class="info-row"><span>Full Name</span><strong>Mel Jansen E. Obani</strong></div>
+      <div class="info-row"><span>Location</span><strong>Asluman, Hamtic, Antique</strong></div>
+      <div class="info-row"><span>Degree</span><strong>Bachelor of Science in IT</strong></div>
+      <div class="info-row"><span>Institution</span><strong>St. Anthony's College</strong></div>
+      <div class="info-row"><span>Expected Graduation</span><strong>2027</strong></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="lead">Academic systems and collaborative builds led from planning to presentation.</p>
+    <div class="grid" style="margin-top:28px">
+      <article class="card project-card">
+        <div class="pthumb">
+          <img src="images/BantayDagat.png" alt="Municipality-Adaptive Fisherfolk &amp; Coastal Resource Management System">
+        </div>
+        <div class="pbody">
+          <h3>Municipality-Adaptive Fisherfolk &amp; Coastal Resource Management System</h3>
+          <div class="meta">CAP102 · Project Assistant Leader</div>
+          <button class="pbtn" type="button"><span>View details</span><svg class="ico"><use href="#i-right"/></svg></button>
+        </div>
+        <div class="pdetails" hidden>
+          <p>An integrated web-based system that supports fisherfolk registration, fishing permit verification, and coastal resource monitoring.</p>
+          <ul class="hl">
+            <li>Team coordination</li>
+            <li>Documentation and research</li>
+          </ul>
+          <div class="ptags">
+            <span class="tag">Adaptive Web Development</span>
+            <span class="tag">Information Management</span>
+            <span class="tag">IoT-based Monitoring</span>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card project-card">
+        <div class="pthumb">
+          <img src="images/Parish_DocuArchiving.png" alt="Document Archiving and Event Management System">
+        </div>
+        <div class="pbody">
+          <h3>Document Archiving and Event Management System</h3>
+          <div class="meta">SIA102 · Project Leader | Front-End Designer</div>
+          <button class="pbtn" type="button"><span>View details</span><svg class="ico"><use href="#i-right"/></svg></button>
+        </div>
+        <div class="pdetails" hidden>
+          <p>A document archiving and event management system with online services for the Parish of Sto. Niño de Guinsang-an.</p>
+          <ul class="hl">
+            <li>Digital document archiving &amp; parish event scheduling</li>
+            <li>Led team coordination, documentation, and system design</li>
+          </ul>
+          <div class="ptags">
+            <span class="tag">Web Development</span>
+            <span class="tag">Information Management</span>
+            <span class="tag">System Analysis</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <div class="pthumb">
+          <img src="images/Promotional_web.png" alt="Aye's RTWStore Promotional Website">
+        </div>
+        <div class="pbody">
+          <h3>Aye's RTWStore Promotional Website</h3>
+          <div class="meta">WS101 · Web Developer</div>
+          <button class="pbtn" type="button"><span>View details</span><svg class="ico"><use href="#i-right"/></svg></button>
+        </div>
+        <div class="pdetails" hidden>
+          <p>A promotional website that presents the shop’s clothing products such as shirts, pants, dresses, store location and other fashion items.</p>
+          <ul class="hl">
+            <li>Product presentation &amp; browsing</li>
+            <li>Project development and system design</li>
+          </ul>
+          <div class="ptags">
+            <span class="tag">Web Development</span>
+            <span class="tag">Responsive Design</span>
+            <span class="tag">User Experience Design</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project-card">
+        <div class="pthumb">
+          <img src="images/SAC_LibClasSys.jpg" alt="SAC Library Classification System">
+        </div>
+        <div class="pbody">
+          <h3>SAC Library Classification System</h3>
+          <div class="meta">CC101 · Project Leader | Programmer</div>
+          <button class="pbtn" type="button"><span>View details</span><svg class="ico"><use href="#i-right"/></svg></button>
+        </div>
+        <div class="pdetails" hidden>
+          <p>An academic system project focused on organizing and classifying library resources.</p>
+          <ul class="hl">
+            <li>Structured cataloging and classification of library materials</li>
+            <li>Directed project workflow and system documentation</li>
+          </ul>
+          <div class="ptags">
+            <span class="tag">Classification Logic</span>
+            <span class="tag">Documentation</span>
+            <span class="tag">Project Management</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="lead">Technical capabilities and professional strengths developed through coursework and leadership.</p>
+    <div class="tabs" role="tablist" aria-label="Skill categories">
+      <button class="tab active" type="button" data-f="all">All Skills</button>
+      <button class="tab" type="button" data-f="tech">Technical Skills</button>
+      <button class="tab" type="button" data-f="prof">Professional Skills</button>
+    </div>
+    <div class="chips">
+      <span class="chip" data-g="tech">Computer and Digital Literacy</span>
+      <span class="chip" data-g="tech">Microsoft Office Applications</span>
+      <span class="chip" data-g="tech">HTML, CSS, JavaScript</span>
+      <span class="chip" data-g="tech">PowerPoint and Canva</span>
+      <span class="chip" data-g="tech">Document Preparation</span>
+      <span class="chip" data-g="prof">Teamwork and Collaboration</span>
+      <span class="chip" data-g="prof">Adaptability</span>
+      <span class="chip" data-g="prof">Attention to Detail</span>
+      <span class="chip" data-g="prof">Willingness to Learn</span>
+      <span class="chip" data-g="prof">Organization</span>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <h2>Leadership &amp; Experiences</h2>
+    <p class="lead">Student leadership roles and organizational responsibilities.</p>
+    <ol class="tl">
+      <li>
+        <h3>Public Information Officer</h3>
+        <div class="meta">SAC Cyberian Student Council · 2025–2026 and 2026–2027</div>
+        <p style="margin-top:6px">Responsible for information dissemination and communication-related activities.</p>
+      </li>
+      <li>
+        <h3>ITD Elecom</h3>
+        <div class="meta">SAC Student Republic · 2024–2025</div>
+        <p style="margin-top:6px">Participated in student election-related activities and organizational responsibilities.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="certifications">
+    <h2>Achievements &amp; Certifications</h2>
+    <p class="lead">Academic honors, subject recognitions, and certificates.</p>
+
+    <div class="grid" style="margin-top:28px">
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <span class="ctype">4th Rank</span>
+          <h3>Dean's Lister</h3>
+          <div class="meta">3rd Year, 2nd Semester · AY 2025–2026</div>
+        </div>
+      </article>
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <span class="ctype">7th Rank</span>
+          <h3>WS 101 Top Student</h3>
+          <div class="meta">3rd Year, 2nd Semester · AY 2025–2026</div>
+        </div>
+      </article>
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <span class="ctype">3rd Rank</span>
+          <h3>Dean's Lister</h3>
+          <div class="meta">3rd Year, 1st Semester · AY 2025–2026</div>
+        </div>
+      </article>
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <span class="ctype">Top 20</span>
+          <h3>Philippine Startup Challenge X</h3>
+          <div class="meta">3rd Year, Summer Bootcamp · AY 2025–2026</div>
+        </div>
+      </article>
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <span class="ctype">8th Rank</span>
+          <h3>IPT 102 Top Student</h3>
+          <div class="meta">3rd Year, 1st Semester · AY 2025–2026</div>
+        </div>
+      </article>
+      <article class="card cert">
+        <svg class="ico"><use href="#i-award"/></svg>
+        <div>
+          <!-- Verify "1.5th Rank" before publishing -->
+          <span class="ctype">1.5th Rank</span>
+          <h3>HCI 101 Topnotcher</h3>
+          <div class="meta">1st Year, 2nd Semester · AY 2023-2024</div>
+        </div>
+      </article>
+    </div>
+
+    <h3 style="margin-top:40px">Certificates &amp; Recognition Gallery</h3>
+    <p class="meta" id="c-note" role="status">Click a certificate card to view it larger or attach a certificate file.</p>
+    <div class="grid" id="c-grid"></div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p class="lead">A visual collection of academic activities, student leadership experiences, seminars and training, IT-related events, project development, and certificates and recognitions.</p>
+    <div class="ggrid" id="g-grid">
+      <button class="gitem" type="button" data-title="Capstone Defense – Team Presentation" data-cat="Project Development">
+        <img src="images/Capstone_Defense.webp" alt="Capstone Defense team holding laptop with Capstone Defended">
+        <span class="gcap"><strong>Capstone Defense</strong><small>Project Development</small></span>
+      </button>
+      <button class="gitem" type="button" data-title="Philippine Startup Challenge X" data-cat="Certificates &amp; Recognitions">
+        <img src="images/DICTStartup_ProsperaTop20.jpg" alt="Startup Challenge Top 20 recognition">
+        <span class="gcap"><strong>Philippine Startup Challenge X</strong><small>Tech Innovation</small></span>
+      </button>
+      <button class="gitem" type="button" data-title="HCI 102 Awarding Ceremony" data-cat="Certificates &amp; Recognitions">
+        <img src="images/HCI102_Awarding.webp" alt="HCI 102 Awarding ceremony with certificates">
+        <span class="gcap"><strong>HCI 102 Awarding</strong><small>Certificates &amp; Recognitions</small></span>
+      </button>
+      <button class="gitem" type="button" data-title="Student Leadership &amp; Council Activities" data-cat="Student Leadership">
+        <img src="images/ITD_PIO.jpg" alt="Student leadership experience">
+        <span class="gcap"><strong>Student Leadership</strong><small>SAC Cyberian Student Council</small></span>
+      </button>
+      <button class="gitem" type="button" data-title="Seminars and Training" data-cat="Seminars &amp; Training">
+        <img src="images/1stSeminar_Conducted.webp" alt="Seminars and training session">
+        <span class="gcap"><strong>Seminars &amp; Training</strong><small>Continuous Learning</small></span>
+      </button>
+      <button class="gitem" type="button" data-title="Academic &amp; IT-Related Events" data-cat="IT-Related Events">
+        <img src="images/ITE101_EduTour.jpg" alt="IT-related academic event">
+        <span class="gcap"><strong>IT-Related Events</strong><small>Academic Activities</small></span>
+      </button>
+    </div>
+  </section>
+
+  <section id="contacts" style="border-bottom:0">
+    <h2>Let's Connect!</h2>
+    <p class="lead">I am open to opportunities, collaborations, and professional connections. Feel free to reach out through the following platforms.</p>
+    <ul class="contact-list" style="margin-top:24px">
+      <li><a href="mailto:mjnsnobani26@gmail.com"><svg class="ico"><use href="#i-mail"/></svg> mjnsnobani26@gmail.com</a></li>
+      <li><a href="https://web.facebook.com/meljansen.encarnacionobani" target="_blank" rel="noopener"><svg class="ico"><use href="#i-fb"/></svg> Facebook Profile</a></li>
+      <li><a href="tel:+639707880433"><svg class="ico"><use href="#i-phone"/></svg> (0970) 788-0433</a></li>
+      <li><span class="contact-static"><svg class="ico"><use href="#i-pin"/></svg> Hamtic, Antique, Philippines</span></li>
+    </ul>
+  </section>
+</main>
+
+<script>
+(function(){
+  var root=document.documentElement,body=document.body;
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var burger=document.getElementById('burger');
+  function setDrawer(o){body.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)}
+  burger.onclick=function(){setDrawer(!body.classList.contains('open'))};
+  document.getElementById('overlay').onclick=function(){setDrawer(false)};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false)});
+  links.forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
+
+  // theme
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  document.getElementById('theme').onclick=function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var n=dark?'light':'dark';root.setAttribute('data-theme',n);
+    try{localStorage.setItem('theme',n)}catch(e){}
+  };
+
+  // active section
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function setActive(id){links.forEach(function(a){var on=a.getAttribute('href')==='#'+id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+  function update(){
+    var y=window.scrollY+window.innerHeight*0.35,cur=secs[0].id;
+    secs.forEach(function(s){if(s&&s.offsetTop<=y)cur=s.id});
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;
+    setActive(cur);
+  }
+  var tt=document.getElementById('totop');
+  window.addEventListener('scroll',function(){tt.classList.toggle('show',window.scrollY>400)},{passive:true});
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);update();
+
+  // lightbox dialog
+  var vw=document.getElementById('viewer');
+  function openViewer(title,src,isPdf){
+    document.getElementById('v-title').textContent=title;
+    var b=document.getElementById('v-body');b.textContent='';
+    var m;
+    if(isPdf){m=document.createElement('iframe');m.title=title}
+    else{m=document.createElement('img');m.alt=title}
+    m.src=src;b.appendChild(m);vw.showModal();
+  }
+  document.getElementById('v-close').onclick=function(){vw.close()};
+  vw.addEventListener('click',function(e){if(e.target===vw)vw.close()});
+  vw.addEventListener('close',function(){document.getElementById('v-body').textContent=''});
+
+  // project details modal
+  [].slice.call(document.querySelectorAll('.project-card')).forEach(function(card){
+    function showProject(){
+      var title=card.querySelector('h3').textContent;
+      var meta=card.querySelector('.meta').textContent;
+      var img=card.querySelector('.pthumb img');
+      var details=card.querySelector('.pdetails');
+      document.getElementById('v-title').textContent=title;
+      var b=document.getElementById('v-body');b.textContent='';
+      var wrap=document.createElement('div');wrap.className='dproj';
+      if(img){
+        var big=document.createElement('img');
+        big.src=img.src;big.alt=img.alt||title;
+        wrap.appendChild(big);
+      }
+      var info=document.createElement('div');info.className='dproj-info';
+      var m=document.createElement('div');m.className='meta';m.textContent=meta;
+      info.appendChild(m);
+      if(details)info.insertAdjacentHTML('beforeend',details.innerHTML);
+      wrap.appendChild(info);
+      b.appendChild(wrap);
+      vw.showModal();
+    }
+    var btn=card.querySelector('.pbtn');
+    var thumb=card.querySelector('.pthumb');
+    if(btn)btn.addEventListener('click',showProject);
+    if(thumb)thumb.addEventListener('click',showProject);
+  });
+
+  // gallery grid lightbox
+  [].slice.call(document.querySelectorAll('.gitem')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var img=btn.querySelector('img');
+      if(img&&img.getAttribute('src'))openViewer(btn.dataset.title||img.alt||'Gallery Photo',img.src,false);
+    });
+  });
+
+  // certifications gallery
+  var certs=[
+    {type:'Award Photo',title:'Dean\'s Lister',issuer:"St. Anthony's College",date:'AY 2025–2026',url:'images/Rank3.jpg'},
+    {type:'Certificate',title:'Cyberian Student Council Recognition',issuer:"St. Anthony's College",date:'AY 2025–2026',url:'images/CyberianSC_Recognition.jpg'},
+    {type:'Award Photo',title:'Basic Computer Literacy Workshop',issuer:"St. Anthony's College",date:'AY 2025–2026',url:'images/ComLit_Workshop.jpg'},
+    {type:'Certificate',title:'Startup Bootcamp Participation & Recognition',issuer:"St. Anthony's College",date:'AY 2024–2025',url:'images/Startup_Bootcamp.jpg'},
+    {type:'Certificate',title:'HCI 102 Recognition & Participation',issuer:"St. Anthony's College",date:'AY 2024–2025',url:'images/HCI102_Awarding.webp'},
+    {type:'Award Photo',title:'Cyberian Student Council Recognition',issuer:"St. Anthony's College",date:'AY 2024–2025',url:'images/ITDSC_2025Awardee.jpg'},
+  ];
+  var grid=document.getElementById('c-grid'),note=document.getElementById('c-note');
+  function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+  function setFile(c,f){
+    if(!(/^image\//.test(f.type)||f.type==='application/pdf')){note.textContent='Please choose an image or a PDF.';return false}
+    if(c.blob)URL.revokeObjectURL(c.url);c.url=URL.createObjectURL(f);c.blob=true;c.pdf=f.type==='application/pdf';
+    note.textContent='File attached. It stays in your browser for this visit only.';return true;
+  }
+  var pick=document.createElement('input');pick.type='file';pick.accept='image/*,application/pdf';
+  function render(){
+    grid.textContent='';
+    certs.forEach(function(c){
+      var card=mk('article','card cc'),th=mk('div','thumb');
+      if(c.url&&!c.pdf){var im=document.createElement('img');im.src=c.url;im.alt=c.title;th.appendChild(im)}
+      else{th.innerHTML='<svg class="ico"><use href="#i-award"/></svg>';if(c.pdf)th.appendChild(mk('span','','\u00a0PDF'))}
+      var bd=mk('div','body');bd.appendChild(mk('span','ctype',c.type));bd.appendChild(mk('h3','',c.title));bd.appendChild(mk('div','meta',c.issuer));bd.appendChild(mk('div','meta',c.date));
+      card.setAttribute('role','button');card.tabIndex=0;card.setAttribute('aria-label',(c.url?'View ':'Attach a file to ')+c.title);
+      function act(){if(c.url)openViewer(c.title,c.url,c.pdf);else{pick.onchange=function(){if(pick.files[0]&&setFile(c,pick.files[0]))render();pick.value=''};pick.click()}}
+      card.onclick=act;card.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}};
+      card.appendChild(th);card.appendChild(bd);grid.appendChild(card);
+    });
+  }
+  render();
+
+  // skills tabs
+  var tabs=[].slice.call(document.querySelectorAll('.tab')),chips=[].slice.call(document.querySelectorAll('.chip'));
+  tabs.forEach(function(t){t.onclick=function(){tabs.forEach(function(x){x.classList.toggle('active',x===t)});chips.forEach(function(c){c.hidden=t.dataset.f!=='all'&&c.dataset.g!==t.dataset.f})}});
+
+  // typing role
+  var el=document.getElementById('role'),roles=['BS Information Technology Student','Aspiring IT Professional','Student Leader','Technology Enthusiast'],ri=0,ci=roles[0].length,del=false;
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){(function tick(){var w=roles[ri],t=del?35:75;ci+=del?-1:1;el.textContent=w.slice(0,ci);
+    if(!del&&ci===w.length){del=true;t=1800}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;t=300}setTimeout(tick,t)})()}
+})();
+</script>
+</body>
+</html>
